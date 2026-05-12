@@ -1,0 +1,18 @@
+Region  : california
+Epoch   : 95
+OA      : 0.8820  (paper: 0.852)
+Kappa   : 0.8516  (paper: 0.806)
+macro F1: 0.8835  (paper: 0.829)
+
+              precision    recall  f1-score   support
+
+      Grapes      0.942     0.844     0.891      1484
+        Rice      0.994     0.992     0.993       646
+     Alfalfa      0.934     0.921     0.928       674
+     Almonds      0.600     0.884     0.715       483
+  Pistachios      0.869     0.956     0.910       340
+      Others      0.896     0.836     0.865      1476
+
+    accuracy                          0.882      5103
+   macro avg      0.872     0.906     0.884      5103
+weighted avg      0.897     0.882     0.886      5103

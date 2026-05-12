@@ -1,0 +1,17 @@
+Region  : arkansas
+Epoch   : 155
+OA      : 0.9645  (paper: 0.968)
+Kappa   : 0.9523  (paper: 0.951)
+macro F1: 0.9426  (paper: 0.933)
+
+              precision    recall  f1-score   support
+
+    Soybeans      0.984     0.933     0.958      1667
+        Rice      0.987     0.982     0.984      1713
+        Corn      0.983     0.988     0.985      1222
+      Cotton      0.976     0.989     0.983       462
+      Others      0.720     0.905     0.802       316
+
+    accuracy                          0.964      5380
+   macro avg      0.930     0.960     0.943      5380
+weighted avg      0.968     0.964     0.966      5380
